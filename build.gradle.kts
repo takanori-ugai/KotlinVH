@@ -67,7 +67,7 @@ kotlin {
                 implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
                 implementation("io.ktor:ktor-client-core:3.6.1")
                 implementation("io.ktor:ktor-client-content-negotiation:3.6.1")
-                implementation("io.ktor:ktor-serialization-kotlinx-json:3.6.1")
+                implementation("io.ktor:ktor-serialization-kotlinx-json:3.6.2")
                 implementation("io.github.oshai:kotlin-logging:8.0.7")
             }
         }
