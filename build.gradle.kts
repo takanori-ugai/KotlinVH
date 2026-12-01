@@ -87,7 +87,7 @@ kotlin {
             dependencies {
                 implementation("io.mockk:mockk:1.14.12")
 //                implementation("org.junit:junit-bom:5.12.0")
-                implementation("io.ktor:ktor-client-mock:3.6.1")
+                implementation("io.ktor:ktor-client-mock:3.6.2")
                 implementation("org.junit.jupiter:junit-jupiter:6.1.3")
                 runtimeOnly("org.junit.platform:junit-platform-launcher:6.1.3")
             }
@@ -100,7 +100,7 @@ kotlin {
         }
         named("jsTest") {
             dependencies {
-                implementation("io.ktor:ktor-client-mock:3.6.1")
+                implementation("io.ktor:ktor-client-mock:3.6.2")
             }
         }
         named("linuxX64Main") {
