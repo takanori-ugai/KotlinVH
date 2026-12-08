@@ -94,7 +94,7 @@ kotlin {
         }
         named("jsMain") {
             dependencies {
-                implementation("io.ktor:ktor-client-js:3.6.1")
+                implementation("io.ktor:ktor-client-js:3.6.2")
                 // implementation("org.jetbrains.kotlinx:kotlinx-nodejs:0.0.7")
             }
         }
