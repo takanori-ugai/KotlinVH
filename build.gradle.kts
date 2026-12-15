@@ -85,7 +85,7 @@ kotlin {
         }
         named("jvmTest") {
             dependencies {
-                implementation("io.mockk:mockk:1.14.12")
+                implementation("io.mockk:mockk:1.14.13")
 //                implementation("org.junit:junit-bom:5.12.0")
                 implementation("io.ktor:ktor-client-mock:3.6.2")
                 implementation("org.junit.jupiter:junit-jupiter:6.1.3")
