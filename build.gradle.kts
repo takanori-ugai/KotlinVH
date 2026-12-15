@@ -164,7 +164,7 @@ tasks {
 }
 
 ktlint {
-    version.set("1.8.0")
+    version.set("2.0.0")
     verbose.set(true)
     outputToConsole.set(true)
     coloredOutput.set(true)
@@ -201,7 +201,7 @@ spotbugs {
 }
 
 jacoco {
-    toolVersion = "0.8.14"
+    toolVersion = "0.8.16"
 }
 
 spotless {
