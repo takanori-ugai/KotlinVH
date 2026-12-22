@@ -80,7 +80,7 @@ kotlin {
         named("jvmMain") {
             dependencies {
                 implementation("io.ktor:ktor-client-cio:3.6.3")
-                implementation("ch.qos.logback:logback-classic:1.6.8")
+                implementation("ch.qos.logback:logback-classic:1.6.10")
             }
         }
         named("jvmTest") {
